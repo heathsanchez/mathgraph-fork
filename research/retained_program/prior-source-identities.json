@@ -1,0 +1,522 @@
+[
+  {
+    "author_test_blob": "e8143bc01f3d4865c6fbbe9cb6031c859e4f7424",
+    "file": "pilot-B/private/case-008/authority.json",
+    "original": "5391455e7c7839e300b63649041806fb5219432e",
+    "pr": 1583,
+    "repo": "dateutil/dateutil",
+    "source_blob": "ad0dbab07ee46f04742a4d4bb8e5de0f6a6fed97"
+  },
+  {
+    "author_test_blob": "b27c4c3eac678375b537d6aa71af1ed01fb7ec9d",
+    "file": "pilot-B/private/case-003/authority.json",
+    "original": "d08471b17880c62b789971ada638707a11d3f8d4",
+    "pr": 3082,
+    "repo": "marshmallow-code/marshmallow",
+    "source_blob": "4149a25e113b88ad658ec2b0c3f34a5391286da3"
+  },
+  {
+    "author_test_blob": "107f79c65e0783c7c866b72651c4d47e04aa6ebc",
+    "file": "pilot-B/private/case-002/authority.json",
+    "original": "1b00618e787f40dfb21eba29caf8f8be7c8e1d93",
+    "pr": 3215,
+    "repo": "pallets/werkzeug",
+    "source_blob": "e4f3aae525d20fefdbaf887fd4b8998b5b4c35e8"
+  },
+  {
+    "author_test_blob": "2cb53ac9d07f0c5e1d860fbd07ce3baade43cfd7",
+    "file": "pilot-B/private/case-001/authority.json",
+    "original": "20be10e566a505cc47bdec5fa6ad56d5fbdfb4ae",
+    "pr": 1984,
+    "repo": "pallets/jinja",
+    "source_blob": "af9f6bc0ee9af03b2e526c4befc4443d0acde4b9"
+  },
+  {
+    "author_test_blob": "4feb2476a6b34f92e4a29b93183648d3d565a028",
+    "file": "pilot-B/private/case-007/authority.json",
+    "original": "bea386c6c81ccb8b3ca46b341fcd2b15958f8df7",
+    "pr": 492,
+    "repo": "python-validators/validators",
+    "source_blob": "5b3b35f12945fe97a248dce0fa95722c945d608d"
+  },
+  {
+    "author_test_blob": "f145a27c1ec5ff17acd322200ef4d2bd63b22f4d",
+    "file": "pilot-B/private/case-005/authority.json",
+    "original": "0224f79fc75efadaafe24dbab9deee2ff616ecd7",
+    "pr": 809,
+    "repo": "pytest-dev/pluggy",
+    "source_blob": "2697705b9e237478fe0774a98e75ff75eefbf6ae"
+  },
+  {
+    "author_test_blob": "63b0dbdb6003dc630c1e33eb2cc7a9a2c853d33c",
+    "file": "pilot-B/private/case-009/authority.json",
+    "original": "d55163654500d8760b479f354eacd1ca64190e02",
+    "pr": 281,
+    "repo": "pypa/distlib",
+    "source_blob": "62dd346fa5764fe6519a047971c93c2abaa5c238"
+  },
+  {
+    "author_test_blob": "de3d10589377395bfef5e86208d379902be1662f",
+    "file": "pilot-B/private/case-004/authority.json",
+    "original": "6851ab593cd25f3c14393e9355d57d22bec2a074",
+    "pr": 1593,
+    "repo": "python-attrs/attrs",
+    "source_blob": "04104d9560400d6b4e974b15ae21340b155d9d6d"
+  },
+  {
+    "author_test_blob": "7d4617ecdb64f538e2a1f83696a48788df8e8c07",
+    "file": "pilot-B/private/case-006/authority.json",
+    "original": "a3ecd3548aff70bef15a61baee0d2d7f22f57992",
+    "pr": 569,
+    "repo": "dbader/schedule",
+    "source_blob": "a73c6a6771c9756d713768520c5b2e49fb8ac0c9"
+  },
+  {
+    "author_test_blob": "4472b85ac00e9e34aa468c22505d5c53985da36d",
+    "file": "pilot-B/rejected/pallets_jinja_2061/source.json",
+    "original": "767b23617628419ae3709ccfb02f9602ae9fe51f",
+    "pr": 2061,
+    "repo": "pallets/jinja",
+    "source_blob": "f062e40740d44098aa5b1dcfeab1cde04c173cc6"
+  },
+  {
+    "author_test_blob": "d6f45f10889ef002f549ee495bf6883b61de8562",
+    "file": "pilot-B/rejected/facelessuser_wcmatch_252/source.json",
+    "original": "f87862a1288df71ae58252c9a9f5e45eb46339ae",
+    "pr": 252,
+    "repo": "facelessuser/wcmatch",
+    "source_blob": "3a720e29e443c8487a07345ce8ca600931ee7d2d"
+  },
+  {
+    "author_test_blob": "45ceaebb5def67d3ede76dc16c9a136663515451",
+    "file": "pilot-B/rejected/more-itertools_more-itertools_1342/source.json",
+    "original": "20c4ee5c63f8f8c35a37aee3b69d95cd2450c09a",
+    "pr": 1342,
+    "repo": "more-itertools/more-itertools",
+    "source_blob": "f2c9dfcfc6517233c833cefb7e25e1dceda07573"
+  },
+  {
+    "author_test_blob": "4a5d7fc7aa60fb124d960595e15020a73acc2694",
+    "file": "pilot-B/rejected/more-itertools_more-itertools_1311/source.json",
+    "original": "0fcdde9cce8bfdc3ba5e84711a990a32b74564a4",
+    "pr": 1311,
+    "repo": "more-itertools/more-itertools",
+    "source_blob": "ee5d3a1f2f23175de34fb0897b8ebb4328d9a99b"
+  },
+  {
+    "author_test_blob": "b3a9351595a6fd7f1aa9c1e35978f08106e43df0",
+    "file": "pilot-B/rejected/more-itertools_more-itertools_1309/source.json",
+    "original": "1ea82a711c69f590054987b5cb194157f8ce8ac4",
+    "pr": 1309,
+    "repo": "more-itertools/more-itertools",
+    "source_blob": "940b8009cc6ee72518d5f2364a3ef4221854b033"
+  },
+  {
+    "author_test_blob": "dfcaac7fcd957e39ea9bce5a5ccea1d86d43b188",
+    "file": "pilot-B/rejected/facelessuser_wcmatch_253/source.json",
+    "original": "a9873047cc81505552a636b01fe2d6d6a48a8090",
+    "pr": 253,
+    "repo": "facelessuser/wcmatch",
+    "source_blob": "d73c81f6376f7a51e642009c0970fb20e0a41bf6"
+  },
+  {
+    "author_test_blob": "e427f43354e2367163dc97f134cc081325fb3ac1",
+    "file": "pilot-B/rejected/facelessuser_wcmatch_274/source.json",
+    "original": "ecbab8be88bbc7b887e58ab5f1d3237d05ea24ef",
+    "pr": 274,
+    "repo": "facelessuser/wcmatch",
+    "source_blob": "30bf2650881f5c5bf14f92a4a7b9a5c0a03ec92f"
+  },
+  {
+    "author_test_blob": "16659c5e8d997d9d7236f2225fd436946f0ff415",
+    "file": "final/private/case-008/authority.json",
+    "original": "a0e1bbc433b107c096e6ebb1aa04f65cd6bfbc65",
+    "pr": 134,
+    "repo": "jg-rp/python-jsonpath",
+    "source_blob": "c4a800b55315da2f442b268fe6c94440355dcb54"
+  },
+  {
+    "author_test_blob": "f145a27c1ec5ff17acd322200ef4d2bd63b22f4d",
+    "file": "final/private/case-003/authority.json",
+    "original": "0224f79fc75efadaafe24dbab9deee2ff616ecd7",
+    "pr": 809,
+    "repo": "pytest-dev/pluggy",
+    "source_blob": "2697705b9e237478fe0774a98e75ff75eefbf6ae"
+  },
+  {
+    "author_test_blob": "5ad2308eb89e6dfa8b0f6362969775b69c692fd6",
+    "file": "final/private/case-002/authority.json",
+    "original": "ab7f8b2f4c0f747d5b1575247ce35e5adaad182e",
+    "pr": 1513,
+    "repo": "python-attrs/attrs",
+    "source_blob": "837e003b6c2e5ce485d0b1cd19bfa398f18a8d18"
+  },
+  {
+    "author_test_blob": "e1a5391ea25d363d15e494570a1f0524aabec067",
+    "file": "final/private/case-001/authority.json",
+    "original": "48b0687e05a5466a91cd5812d604fa37ad0943b4",
+    "pr": 1852,
+    "repo": "pallets/jinja",
+    "source_blob": "074e9b1871bb9584f7038ebb632ef16ef418322a"
+  },
+  {
+    "author_test_blob": "4fbac2b6b7fb8d19131516dad961efb1da161c55",
+    "file": "final/private/case-007/authority.json",
+    "original": "a95585e021c56b452fda2f4c2795fe046b7ac0e4",
+    "pr": 78,
+    "repo": "mewwts/addict",
+    "source_blob": "1d8b86bbc3a967093c418952e519d0ebd3aa24bc"
+  },
+  {
+    "author_test_blob": "4feb2476a6b34f92e4a29b93183648d3d565a028",
+    "file": "final/private/case-005/authority.json",
+    "original": "bea386c6c81ccb8b3ca46b341fcd2b15958f8df7",
+    "pr": 492,
+    "repo": "python-validators/validators",
+    "source_blob": "5b3b35f12945fe97a248dce0fa95722c945d608d"
+  },
+  {
+    "author_test_blob": "84a4cc41dfedaf4ab60e0de2627ee8870eea848d",
+    "file": "final/private/case-011/authority.json",
+    "original": "8ca340f59e079e3b513068c76be9654205350542",
+    "pr": 386,
+    "repo": "astanin/python-tabulate",
+    "source_blob": "7a9ae6253d70b9e984d02504729c34f8b74561f2"
+  },
+  {
+    "author_test_blob": "bea222300ff5dbdd6779ee5166a965f03c05e78c",
+    "file": "final/private/case-009/authority.json",
+    "original": "91869202f2be94bac3aadcba3324f3e231e6d063",
+    "pr": 68,
+    "repo": "python-hyper/rfc3986",
+    "source_blob": "0a7345669397b9d3d298812d8e3febc454506cac"
+  },
+  {
+    "author_test_blob": "7d4617ecdb64f538e2a1f83696a48788df8e8c07",
+    "file": "final/private/case-004/authority.json",
+    "original": "a3ecd3548aff70bef15a61baee0d2d7f22f57992",
+    "pr": 569,
+    "repo": "dbader/schedule",
+    "source_blob": "a73c6a6771c9756d713768520c5b2e49fb8ac0c9"
+  },
+  {
+    "author_test_blob": "4afc19632da715a30499d778b951773240ee9609",
+    "file": "final/private/case-010/authority.json",
+    "original": "543fcef39c6aceb4f5ebca15ec0def00d5568386",
+    "pr": 717,
+    "repo": "python-poetry/tomlkit",
+    "source_blob": "d636acd63a8954c7d9b2d4818407e2c2d2028051"
+  },
+  {
+    "author_test_blob": "63b0dbdb6003dc630c1e33eb2cc7a9a2c853d33c",
+    "file": "final/private/case-006/authority.json",
+    "original": "d55163654500d8760b479f354eacd1ca64190e02",
+    "pr": 281,
+    "repo": "pypa/distlib",
+    "source_blob": "62dd346fa5764fe6519a047971c93c2abaa5c238"
+  },
+  {
+    "author_test_blob": "a6b8f476f6702d79cb8de395b1ab6c72e69a1f88",
+    "file": "final/rejected/pytest-dev_py_243/source.json",
+    "original": "f7b20d2cc71c96f2d0daba6ad2e9e83c49f60f1b",
+    "pr": 243,
+    "repo": "pytest-dev/py",
+    "source_blob": "de6dcb4f181c051767fa051c6a3f448da4b7e2dc"
+  },
+  {
+    "author_test_blob": "8f0d62d761e4c96913c069678dacf7e2c1c89e2b",
+    "file": "final/rejected/facelessuser_wcmatch_275/source.json",
+    "original": "ceaad3bc943c8e15cb31bfac831f388770e1ff96",
+    "pr": 275,
+    "repo": "facelessuser/wcmatch",
+    "source_blob": "5a2157c0a1da6a981de13bf1505c95ae69643054"
+  },
+  {
+    "author_test_blob": "cadd0c98d78dde74be5e90f20d0ae5c15a27b531",
+    "file": "final/rejected/mewwts_addict_89/source.json",
+    "original": "2540b0ed240643b2fc28e0d9045f8248e97c08e9",
+    "pr": 89,
+    "repo": "mewwts/addict",
+    "source_blob": "66555db698225db4d98fb051104602b5c61e55bc"
+  },
+  {
+    "author_test_blob": "ae009362b440c7ef9e741dca32bcbce9c80b2894",
+    "file": "final/rejected/pytest-dev_py_229/source.json",
+    "original": "1e99d20f31ef511fc2f1a9e49ba970acad441d4e",
+    "pr": 229,
+    "repo": "pytest-dev/py",
+    "source_blob": "0e856a66da06f0dacc92feb680c435b915e3b2da"
+  },
+  {
+    "author_test_blob": "661f7766e90238268d0f5d296837ef070ffdda49",
+    "file": "final/rejected/jazzband_tablib_656/source.json",
+    "original": "9f312920549ac0dbbdcc5c3a93c75ffd2e146242",
+    "pr": 656,
+    "repo": "jazzband/tablib",
+    "source_blob": "92f586788644bc33305b518bf57dde5d144bfa9f"
+  },
+  {
+    "author_test_blob": "a0c4f1f510762800b48e40bd2b3fc14cef4a7155",
+    "file": "final/rejected/more-itertools_more-itertools_1345/source.json",
+    "original": "08dca284ba5446a026afdc34067b658f9da989eb",
+    "pr": 1345,
+    "repo": "more-itertools/more-itertools",
+    "source_blob": "7218029bf0cf1bdd3ead5805bca3a55874d22df0"
+  },
+  {
+    "author_test_blob": "45ceaebb5def67d3ede76dc16c9a136663515451",
+    "file": "final/rejected/more-itertools_more-itertools_1342/source.json",
+    "original": "20c4ee5c63f8f8c35a37aee3b69d95cd2450c09a",
+    "pr": 1342,
+    "repo": "more-itertools/more-itertools",
+    "source_blob": "f2c9dfcfc6517233c833cefb7e25e1dceda07573"
+  },
+  {
+    "author_test_blob": "4a5d7fc7aa60fb124d960595e15020a73acc2694",
+    "file": "final/rejected/more-itertools_more-itertools_1311/source.json",
+    "original": "0fcdde9cce8bfdc3ba5e84711a990a32b74564a4",
+    "pr": 1311,
+    "repo": "more-itertools/more-itertools",
+    "source_blob": "ee5d3a1f2f23175de34fb0897b8ebb4328d9a99b"
+  },
+  {
+    "author_test_blob": "4b0500d916504e9f3b747967b2a1ae6096876cbc",
+    "file": "final/rejected/jazzband_tablib_613/source.json",
+    "original": "70775bc922602ae535e0b2e525f6926030334ab8",
+    "pr": 613,
+    "repo": "jazzband/tablib",
+    "source_blob": "adab7e1850679cb5b9551546a7dab22696adc22b"
+  },
+  {
+    "author_test_blob": "0fd7de88a31a6a283f547cbd8847796fb60434ae",
+    "file": "final/rejected/cdgriffith_Box_310/source.json",
+    "original": "2654ecb017c19ab999b8c25f69c6eea9f50ef9bb",
+    "pr": 310,
+    "repo": "cdgriffith/Box",
+    "source_blob": "72609ff9d4dc92174e79d1ee258aca287f2e61c6"
+  },
+  {
+    "author_test_blob": "313de7b86597582410ffc9b177609c41e7ae8891",
+    "file": "final/rejected/cdgriffith_Box_306/source.json",
+    "original": "1252fc4a7e10a938734b375b32341b0a630a05b8",
+    "pr": 306,
+    "repo": "cdgriffith/Box",
+    "source_blob": "2542c3715b5cc4e75baff63bc08a5e98508ea0e6"
+  },
+  {
+    "author_test_blob": "fc0e82665f7ee9bfd894c90687b80c97dd6d72a5",
+    "file": "final/rejected/pytest-dev_py_141/source.json",
+    "original": "7f845843c3527c4b6a6a4927cd8ae68362a6570f",
+    "pr": 141,
+    "repo": "pytest-dev/py",
+    "source_blob": "0e03b697006c4d2e5977d588b1222cbb11778e79"
+  },
+  {
+    "author_test_blob": "755e29eac4314b65d9189d252a290d4375faafae",
+    "file": "final/rejected/python-humanize_humanize_359/source.json",
+    "original": "984526c02448110a8392dde3f5e26096dfd7c729",
+    "pr": 359,
+    "repo": "python-humanize/humanize",
+    "source_blob": "2dfeffe4365fce954548580aa04e05ebedf2bf5d"
+  },
+  {
+    "author_test_blob": "6f0a664a133bd1c69e8e086ae69b04fedaeaf8b9",
+    "file": "final/rejected/python-humanize_humanize_392/source.json",
+    "original": "14965a74953eb5119859975e7c452a04b481cdae",
+    "pr": 392,
+    "repo": "python-humanize/humanize",
+    "source_blob": "727435f274d8d4628dbc7c89d60c2d18462e53ae"
+  },
+  {
+    "author_test_blob": "dfcaac7fcd957e39ea9bce5a5ccea1d86d43b188",
+    "file": "final/rejected/facelessuser_wcmatch_253/source.json",
+    "original": "a9873047cc81505552a636b01fe2d6d6a48a8090",
+    "pr": 253,
+    "repo": "facelessuser/wcmatch",
+    "source_blob": "d73c81f6376f7a51e642009c0970fb20e0a41bf6"
+  },
+  {
+    "author_test_blob": "1882acd3d09072515edc13802096431b9616c6aa",
+    "file": "final/rejected/python-humanize_humanize_479/source.json",
+    "original": "d16e6352c9785c5ab86de0133222bd22e89b0db2",
+    "pr": 479,
+    "repo": "python-humanize/humanize",
+    "source_blob": "7c4a28eb73a73764bef7563e05867285b046e8ea"
+  },
+  {
+    "author_test_blob": "e427f43354e2367163dc97f134cc081325fb3ac1",
+    "file": "final/rejected/facelessuser_wcmatch_274/source.json",
+    "original": "ecbab8be88bbc7b887e58ab5f1d3237d05ea24ef",
+    "pr": 274,
+    "repo": "facelessuser/wcmatch",
+    "source_blob": "30bf2650881f5c5bf14f92a4a7b9a5c0a03ec92f"
+  },
+  {
+    "author_test_blob": "32f0e4b155010c05ed765af570d4e25e260c7463",
+    "file": "final/rejected/jazzband_tablib_651/source.json",
+    "original": "163f5e112781dd11c90cadc6dab99b5132274814",
+    "pr": 651,
+    "repo": "jazzband/tablib",
+    "source_blob": "eb82a9c84e536fb13214ef5e1ed843bc5fc82d95"
+  },
+  {
+    "author_test_blob": "f145a27c1ec5ff17acd322200ef4d2bd63b22f4d",
+    "file": "pilot-A/private/case-003/authority.json",
+    "original": "0224f79fc75efadaafe24dbab9deee2ff616ecd7",
+    "pr": 809,
+    "repo": "pytest-dev/pluggy",
+    "source_blob": "2697705b9e237478fe0774a98e75ff75eefbf6ae"
+  },
+  {
+    "author_test_blob": "de3d10589377395bfef5e86208d379902be1662f",
+    "file": "pilot-A/private/case-002/authority.json",
+    "original": "6851ab593cd25f3c14393e9355d57d22bec2a074",
+    "pr": 1593,
+    "repo": "python-attrs/attrs",
+    "source_blob": "04104d9560400d6b4e974b15ae21340b155d9d6d"
+  },
+  {
+    "author_test_blob": "2cb53ac9d07f0c5e1d860fbd07ce3baade43cfd7",
+    "file": "pilot-A/private/case-001/authority.json",
+    "original": "20be10e566a505cc47bdec5fa6ad56d5fbdfb4ae",
+    "pr": 1984,
+    "repo": "pallets/jinja",
+    "source_blob": "af9f6bc0ee9af03b2e526c4befc4443d0acde4b9"
+  },
+  {
+    "author_test_blob": "e8143bc01f3d4865c6fbbe9cb6031c859e4f7424",
+    "file": "pilot-A/private/case-005/authority.json",
+    "original": "5391455e7c7839e300b63649041806fb5219432e",
+    "pr": 1583,
+    "repo": "dateutil/dateutil",
+    "source_blob": "ad0dbab07ee46f04742a4d4bb8e5de0f6a6fed97"
+  },
+  {
+    "author_test_blob": "4feb2476a6b34f92e4a29b93183648d3d565a028",
+    "file": "pilot-A/private/case-004/authority.json",
+    "original": "bea386c6c81ccb8b3ca46b341fcd2b15958f8df7",
+    "pr": 492,
+    "repo": "python-validators/validators",
+    "source_blob": "5b3b35f12945fe97a248dce0fa95722c945d608d"
+  },
+  {
+    "author_test_blob": "63b0dbdb6003dc630c1e33eb2cc7a9a2c853d33c",
+    "file": "pilot-A/private/case-006/authority.json",
+    "original": "d55163654500d8760b479f354eacd1ca64190e02",
+    "pr": 281,
+    "repo": "pypa/distlib",
+    "source_blob": "62dd346fa5764fe6519a047971c93c2abaa5c238"
+  },
+  {
+    "author_test_blob": "5f8a104e44cb43f837c4a2746c12e342f4ab5529",
+    "file": "pilot-A/rejected/pallets_werkzeug_3129/source.json",
+    "original": "795f4eaf6ef1fdc2fd1d7114c61ad384ede4322c",
+    "pr": 3129,
+    "repo": "pallets/werkzeug",
+    "source_blob": "42f7aa4683bcbd612fc8c5032572d5c48d3fc99e"
+  },
+  {
+    "author_test_blob": "7d4617ecdb64f538e2a1f83696a48788df8e8c07",
+    "file": "pilot-A/rejected/dbader_schedule_569/source.json",
+    "original": "a3ecd3548aff70bef15a61baee0d2d7f22f57992",
+    "pr": 569,
+    "repo": "dbader/schedule",
+    "source_blob": "a73c6a6771c9756d713768520c5b2e49fb8ac0c9"
+  },
+  {
+    "author_test_blob": "d69ce14cfdb3be9779184956f1cc2241200234f9",
+    "file": "pilot-A/rejected/marshmallow-code_marshmallow_2903/source.json",
+    "original": "65374df0c31cdc45acc4435741779298201306a2",
+    "pr": 2903,
+    "repo": "marshmallow-code/marshmallow",
+    "source_blob": "d4a853b242067d957c849c837ae8a56afb754bc2"
+  },
+  {
+    "author_test_blob": "4472b85ac00e9e34aa468c22505d5c53985da36d",
+    "file": "pilot-A/rejected/pallets_jinja_2061/source.json",
+    "original": "767b23617628419ae3709ccfb02f9602ae9fe51f",
+    "pr": 2061,
+    "repo": "pallets/jinja",
+    "source_blob": "f062e40740d44098aa5b1dcfeab1cde04c173cc6"
+  },
+  {
+    "author_test_blob": "d6f45f10889ef002f549ee495bf6883b61de8562",
+    "file": "pilot-A/rejected/facelessuser_wcmatch_252/source.json",
+    "original": "f87862a1288df71ae58252c9a9f5e45eb46339ae",
+    "pr": 252,
+    "repo": "facelessuser/wcmatch",
+    "source_blob": "3a720e29e443c8487a07345ce8ca600931ee7d2d"
+  },
+  {
+    "author_test_blob": "45ceaebb5def67d3ede76dc16c9a136663515451",
+    "file": "pilot-A/rejected/more-itertools_more-itertools_1342/source.json",
+    "original": "20c4ee5c63f8f8c35a37aee3b69d95cd2450c09a",
+    "pr": 1342,
+    "repo": "more-itertools/more-itertools",
+    "source_blob": "f2c9dfcfc6517233c833cefb7e25e1dceda07573"
+  },
+  {
+    "author_test_blob": "4a5d7fc7aa60fb124d960595e15020a73acc2694",
+    "file": "pilot-A/rejected/more-itertools_more-itertools_1311/source.json",
+    "original": "0fcdde9cce8bfdc3ba5e84711a990a32b74564a4",
+    "pr": 1311,
+    "repo": "more-itertools/more-itertools",
+    "source_blob": "ee5d3a1f2f23175de34fb0897b8ebb4328d9a99b"
+  },
+  {
+    "author_test_blob": "b3a9351595a6fd7f1aa9c1e35978f08106e43df0",
+    "file": "pilot-A/rejected/more-itertools_more-itertools_1309/source.json",
+    "original": "1ea82a711c69f590054987b5cb194157f8ce8ac4",
+    "pr": 1309,
+    "repo": "more-itertools/more-itertools",
+    "source_blob": "940b8009cc6ee72518d5f2364a3ef4221854b033"
+  },
+  {
+    "author_test_blob": "752e544e1215f22008e998a111bf31d8375bfb25",
+    "file": "pilot-A/rejected/marshmallow-code_marshmallow_3016/source.json",
+    "original": "3207be31474530f7c0685dfbd7b4faca5b35fbf5",
+    "pr": 3016,
+    "repo": "marshmallow-code/marshmallow",
+    "source_blob": "3463a474fecd68b2f00121eaef5468239b8d4e19"
+  },
+  {
+    "author_test_blob": "dfcaac7fcd957e39ea9bce5a5ccea1d86d43b188",
+    "file": "pilot-A/rejected/facelessuser_wcmatch_253/source.json",
+    "original": "a9873047cc81505552a636b01fe2d6d6a48a8090",
+    "pr": 253,
+    "repo": "facelessuser/wcmatch",
+    "source_blob": "d73c81f6376f7a51e642009c0970fb20e0a41bf6"
+  },
+  {
+    "author_test_blob": "e427f43354e2367163dc97f134cc081325fb3ac1",
+    "file": "pilot-A/rejected/facelessuser_wcmatch_274/source.json",
+    "original": "ecbab8be88bbc7b887e58ab5f1d3237d05ea24ef",
+    "pr": 274,
+    "repo": "facelessuser/wcmatch",
+    "source_blob": "30bf2650881f5c5bf14f92a4a7b9a5c0a03ec92f"
+  },
+  {
+    "author_test_blob": "fa71b3cffba3b4213fbfa81c24958288a41a101c",
+    "file": "pilot-A/rejected/dbader_schedule_430/source.json",
+    "original": "170b63afc58af0456f40b139199272caa3a99d99",
+    "pr": 430,
+    "repo": "dbader/schedule",
+    "source_blob": "99dbef9fcb935ebb1f0a0416e44ac92ddd962155"
+  },
+  {
+    "author_test_blob": "107f79c65e0783c7c866b72651c4d47e04aa6ebc",
+    "file": "pilot-A/rejected/pallets_werkzeug_3215/source.json",
+    "original": "1b00618e787f40dfb21eba29caf8f8be7c8e1d93",
+    "pr": 3215,
+    "repo": "pallets/werkzeug",
+    "source_blob": "e4f3aae525d20fefdbaf887fd4b8998b5b4c35e8"
+  },
+  {
+    "author_test_blob": "b27c4c3eac678375b537d6aa71af1ed01fb7ec9d",
+    "file": "pilot-A/rejected/marshmallow-code_marshmallow_3082/source.json",
+    "original": "d08471b17880c62b789971ada638707a11d3f8d4",
+    "pr": 3082,
+    "repo": "marshmallow-code/marshmallow",
+    "source_blob": "4149a25e113b88ad658ec2b0c3f34a5391286da3"
+  }
+]

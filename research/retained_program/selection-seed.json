@@ -1,0 +1,104 @@
+{
+  "pool": [
+    "pallets-eco/blinker",
+    "tqdm/tqdm",
+    "tartley/colorama",
+    "spulec/freezegun",
+    "python-trio/outcome",
+    "grantjenks/python-sortedcontainers",
+    "scrapinghub/w3lib",
+    "python-hyper/hyperframe",
+    "python-hyper/hpack",
+    "hynek/structlog",
+    "simplejson/simplejson",
+    "ICRAR/ijson",
+    "bottlepy/bottle",
+    "jazzband/inflect",
+    "uiri/toml",
+    "prettytable/prettytable",
+    "micheles/decorator",
+    "chardet/chardet",
+    "seatgeek/fuzzywuzzy",
+    "un33k/python-slugify",
+    "scrapinghub/dateparser",
+    "jaraco/path",
+    "jaraco/text",
+    "jaraco/functools",
+    "alecthomas/voluptuous",
+    "mahmoud/boltons",
+    "pytoolz/toolz",
+    "davidhalter/parso",
+    "davidhalter/jedi",
+    "agronholm/exceptiongroup",
+    "Infinidat/munch",
+    "drgrib/dotmap",
+    "Kludex/python-multipart",
+    "stchris/untangle",
+    "martinblech/xmltodict",
+    "python-tz/tzlocal",
+    "untitaker/python-atomicwrites",
+    "Pylons/webob",
+    "PyCQA/mccabe",
+    "PyCQA/pycodestyle",
+    "lepture/mistune",
+    "dgilland/pydash",
+    "pallets-eco/cachelib",
+    "ionelmc/python-lazy-object-proxy",
+    "jazzband/configobj",
+    "cjrh/lazy-object-proxy",
+    "python-benedict/python-benedict",
+    "jdunck/python-unicodecsv",
+    "tkem/cachetools",
+    "jaraco/more_itertools"
+  ],
+  "ros_excluded": [
+    "python-hyper/hpack",
+    "hynek/structlog",
+    "simplejson/simplejson",
+    "bottlepy/bottle",
+    "jazzband/inflect",
+    "uiri/toml",
+    "un33k/python-slugify",
+    "mahmoud/boltons",
+    "lepture/mistune",
+    "tkem/cachetools"
+  ],
+  "scope_documents": [
+    {
+      "id": "3e43e523d7ab81acb430d6d18ad258e9",
+      "title": "🧠 Canonical Research State",
+      "last_edited": "2026-11-28T22:31:56.701Z",
+      "length": 3702067
+    },
+    {
+      "id": "4103e523d7ab81f0945fdc7d8ff9ae02",
+      "title": "🎯 2026-11-07 — Two-lane value capture and causal reuse execution contract (PRIVATE)",
+      "last_edited": "2026-11-28T19:39:44.893Z",
+      "length": 421992
+    },
+    {
+      "id": "3e43e523d7ab81cc85abdeec64081445",
+      "title": "🧭 Metalogic Research OS",
+      "last_edited": "2026-11-26T19:27:29.645Z",
+      "length": 166181
+    },
+    {
+      "id": "3e43e523d7ab81a5bbc9e405e81aba6c",
+      "title": "📍 Research Checkpoints",
+      "last_edited": "2026-11-28T19:20:08.798Z",
+      "length": 1907573
+    }
+  ],
+  "extra_exclusions": [
+    {
+      "repo": "suor/funcy",
+      "pr": 211,
+      "reason": "completed recipe trial"
+    },
+    {
+      "repo": "jquast/wcwidth",
+      "pr": 319,
+      "reason": "Z metadata known before this trial"
+    }
+  ]
+}

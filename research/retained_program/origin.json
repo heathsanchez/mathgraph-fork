@@ -1,0 +1,14 @@
+{
+  "boundary": "Already exposed P7 cases, selector compatibility only; no native replay or new learning warrant.",
+  "old_calibration_decisions": 15,
+  "packet_sha256": "f20d5dc0e4870a85b2bc21f881ffd1ad1cd769f383a649a88517874c74c14c10",
+  "policy_sha256": "6eb40e9c1cf1a42cff405ab598807c37ee85470c4056f1874c89ab5441d4d0ae",
+  "unchanged_files": {
+    "engine/admit_legacy.py": "e52a42ad937f1319407b71fc3f36100681c8e192d6923248c878eb086bf41413",
+    "engine/context_acquisition.py": "da06abd2c106a80800e8b1f3f08b76ca8c05d55e90352d40976318689f721e4c",
+    "engine/loop.py": "7efca0ace73714bb5a00f089e9243cf9697b15afd5ce49b243379217c091e84d",
+    "engine/native.py": "7ac8120580b1c5fee4e5a9630ecc62240fda2d33502de51ad7afac637e85446f",
+    "engine/trace_plugin.py": "585d5008a18ae91623568aebb446f0467df8442541433b7fe6550e6c62531ca4",
+    "gap_conditional_cell/structural.py": "88e637c8511aebd7842c28da4c69c2b6a81c3f6180e960c6221c85adc048526c"
+  }
+}

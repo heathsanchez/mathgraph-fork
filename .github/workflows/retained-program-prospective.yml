@@ -1,0 +1,60 @@
+name: Frozen executable program prospective comparison
+on:
+  push:
+    branches: [research/retained-method-funcy-20261129]
+    paths: [.github/workflows/retained-program-prospective.yml]
+permissions:
+  contents: read
+concurrency:
+  group: frozen-program-prospective-20261129
+  cancel-in-progress: false
+jobs:
+  native-comparison:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.14'
+      - name: Original program, scope, ablation, seal and authority guards
+        run: python -m unittest discover -s research/retained_program -p test_program.py -v
+      - name: Complete prospective source admission before model proposals
+        id: admit
+        run: python research/retained_program/run.py admit
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Install existing model transport
+        if: steps.admit.outputs.ready == 'true'
+        run: python -m pip install openai==2.9.0
+      - name: Common initial proposals sealed before judging
+        if: steps.admit.outputs.ready == 'true'
+        run: python research/retained_program/run.py initial
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      - name: Native initial residuals at exact original source
+        if: steps.admit.outputs.ready == 'true'
+        run: python research/retained_program/run.py initial_judge
+      - name: Frozen program, actual ablation, free ordinary selection and matched repair draws
+        if: steps.admit.outputs.ready == 'true'
+        run: python research/retained_program/run.py expand
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      - name: Hidden native comparison with fixed case denominator
+        if: steps.admit.outputs.ready == 'true'
+        run: python research/retained_program/run.py judge
+      - name: Exact-source replay and qualified causal preservation followups
+        if: steps.admit.outputs.ready == 'true'
+        run: python research/retained_program/run.py replay
+      - name: Preserve failures and all immutable source and model receipts
+        if: always()
+        run: python research/retained_program/run.py bundle
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: frozen-program-prospective-evidence
+          path: research/retained_program/evidence.zip
+          if-no-files-found: error
+          retention-days: 90

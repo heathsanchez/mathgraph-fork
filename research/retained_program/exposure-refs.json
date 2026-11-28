@@ -1,0 +1,4544 @@
+[
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 17,
+    "repo": "alexmojaki/pure_eval"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 24,
+    "repo": "alexmojaki/pure_eval"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 867,
+    "repo": "andialbrecht/sqlparse"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 968,
+    "repo": "arrow-py/arrow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 986,
+    "repo": "arrow-py/arrow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1016,
+    "repo": "arrow-py/arrow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1042,
+    "repo": "arrow-py/arrow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1045,
+    "repo": "arrow-py/arrow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1051,
+    "repo": "arrow-py/arrow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1057,
+    "repo": "arrow-py/arrow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1074,
+    "repo": "arrow-py/arrow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1086,
+    "repo": "arrow-py/arrow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 1091,
+    "repo": "arrow-py/arrow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 1107,
+    "repo": "arrow-py/arrow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 1114,
+    "repo": "arrow-py/arrow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 1121,
+    "repo": "arrow-py/arrow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 1123,
+    "repo": "arrow-py/arrow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 1163,
+    "repo": "arrow-py/arrow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 1171,
+    "repo": "arrow-py/arrow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 1172,
+    "repo": "arrow-py/arrow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 1224,
+    "repo": "arrow-py/arrow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 1239,
+    "repo": "arrow-py/arrow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 1242,
+    "repo": "arrow-py/arrow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 1264,
+    "repo": "arrow-py/arrow"
+  },
+  {
+    "paths": [
+      "final/cohort_exposure_check.json",
+      "final/private/case-011/authority.json",
+      "final/receipts/admission.json",
+      "final/receipts/extension_inflight.json",
+      "independent-final-audit.json",
+      "result-data.json"
+    ],
+    "pr": 386,
+    "repo": "astanin/python-tabulate"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 410,
+    "repo": "astanin/python-tabulate"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 412,
+    "repo": "astanin/python-tabulate"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 413,
+    "repo": "astanin/python-tabulate"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 174,
+    "repo": "cdgriffith/box"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 243,
+    "repo": "cdgriffith/box"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 259,
+    "repo": "cdgriffith/box"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 268,
+    "repo": "cdgriffith/box"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json",
+      "final/rejected/cdgriffith_Box_306/source.json"
+    ],
+    "pr": 306,
+    "repo": "cdgriffith/box"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json",
+      "final/rejected/cdgriffith_Box_310/source.json"
+    ],
+    "pr": 310,
+    "repo": "cdgriffith/box"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 314,
+    "repo": "cdgriffith/box"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 315,
+    "repo": "cdgriffith/box"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 322,
+    "repo": "cdgriffith/box"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 335,
+    "repo": "cdgriffith/box"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 345,
+    "repo": "cdgriffith/box"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 357,
+    "repo": "cdgriffith/box"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 18,
+    "repo": "dabeaz/sly"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 51,
+    "repo": "dabeaz/sly"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 109,
+    "repo": "dabeaz/sly"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json"
+    ],
+    "pr": 1417,
+    "repo": "dateutil/dateutil"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json"
+    ],
+    "pr": 1424,
+    "repo": "dateutil/dateutil"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json"
+    ],
+    "pr": 1461,
+    "repo": "dateutil/dateutil"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json"
+    ],
+    "pr": 1467,
+    "repo": "dateutil/dateutil"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json"
+    ],
+    "pr": 1577,
+    "repo": "dateutil/dateutil"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json"
+    ],
+    "pr": 1578,
+    "repo": "dateutil/dateutil"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json"
+    ],
+    "pr": 1579,
+    "repo": "dateutil/dateutil"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json"
+    ],
+    "pr": 1581,
+    "repo": "dateutil/dateutil"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/exposure_audit.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/private/case-005/authority.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/exposure_audit.json",
+      "pilot-B/private/case-008/authority.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 1583,
+    "repo": "dateutil/dateutil"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 1585,
+    "repo": "dateutil/dateutil"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 1621,
+    "repo": "dateutil/dateutil"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 1667,
+    "repo": "dateutil/dateutil"
+  },
+  {
+    "paths": [
+      "pilot-A/receipts/admission.json"
+    ],
+    "pr": 306,
+    "repo": "dbader/schedule"
+  },
+  {
+    "paths": [
+      "pilot-A/receipts/admission.json"
+    ],
+    "pr": 323,
+    "repo": "dbader/schedule"
+  },
+  {
+    "paths": [
+      "pilot-A/receipts/admission.json"
+    ],
+    "pr": 415,
+    "repo": "dbader/schedule"
+  },
+  {
+    "paths": [
+      "pilot-A/receipts/admission.json"
+    ],
+    "pr": 426,
+    "repo": "dbader/schedule"
+  },
+  {
+    "paths": [
+      "pilot-A/receipts/admission.json",
+      "pilot-A/rejected/dbader_schedule_430/source.json"
+    ],
+    "pr": 430,
+    "repo": "dbader/schedule"
+  },
+  {
+    "paths": [
+      "pilot-A/receipts/admission.json"
+    ],
+    "pr": 435,
+    "repo": "dbader/schedule"
+  },
+  {
+    "paths": [
+      "pilot-A/receipts/admission.json"
+    ],
+    "pr": 437,
+    "repo": "dbader/schedule"
+  },
+  {
+    "paths": [
+      "pilot-A/receipts/admission.json"
+    ],
+    "pr": 515,
+    "repo": "dbader/schedule"
+  },
+  {
+    "paths": [
+      "pilot-A/receipts/admission.json"
+    ],
+    "pr": 520,
+    "repo": "dbader/schedule"
+  },
+  {
+    "paths": [
+      "pilot-A/receipts/admission.json"
+    ],
+    "pr": 563,
+    "repo": "dbader/schedule"
+  },
+  {
+    "paths": [
+      "final/cohort_exposure_check.json",
+      "final/private/case-004/authority.json",
+      "final/qualification_history/exposure_audit.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "independent-final-audit.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-A/rejected/dbader_schedule_569/source.json",
+      "pilot-B/exposure_audit.json",
+      "pilot-B/private/case-006/authority.json",
+      "pilot-B/receipts/admission.json",
+      "result-data.json"
+    ],
+    "pr": 569,
+    "repo": "dbader/schedule"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 601,
+    "repo": "dbader/schedule"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 162,
+    "repo": "executablebooks/mdit-py-plugins"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 164,
+    "repo": "executablebooks/mdit-py-plugins"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 165,
+    "repo": "executablebooks/mdit-py-plugins"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 168,
+    "repo": "executablebooks/mdit-py-plugins"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 172,
+    "repo": "executablebooks/mdit-py-plugins"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 41,
+    "repo": "facelessuser/bracex"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 47,
+    "repo": "facelessuser/bracex"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 51,
+    "repo": "facelessuser/bracex"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 52,
+    "repo": "facelessuser/bracex"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 53,
+    "repo": "facelessuser/bracex"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 54,
+    "repo": "facelessuser/bracex"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 57,
+    "repo": "facelessuser/bracex"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 62,
+    "repo": "facelessuser/bracex"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 247,
+    "repo": "facelessuser/wcmatch"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 249,
+    "repo": "facelessuser/wcmatch"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 251,
+    "repo": "facelessuser/wcmatch"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-A/rejected/facelessuser_wcmatch_252/source.json",
+      "pilot-B/receipts/admission.json",
+      "pilot-B/rejected/facelessuser_wcmatch_252/source.json"
+    ],
+    "pr": 252,
+    "repo": "facelessuser/wcmatch"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "final/rejected/facelessuser_wcmatch_253/source.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-A/rejected/facelessuser_wcmatch_253/source.json",
+      "pilot-B/receipts/admission.json",
+      "pilot-B/rejected/facelessuser_wcmatch_253/source.json"
+    ],
+    "pr": 253,
+    "repo": "facelessuser/wcmatch"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 257,
+    "repo": "facelessuser/wcmatch"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 259,
+    "repo": "facelessuser/wcmatch"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 260,
+    "repo": "facelessuser/wcmatch"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 263,
+    "repo": "facelessuser/wcmatch"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "final/rejected/facelessuser_wcmatch_274/source.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-A/rejected/facelessuser_wcmatch_274/source.json",
+      "pilot-B/receipts/admission.json",
+      "pilot-B/rejected/facelessuser_wcmatch_274/source.json"
+    ],
+    "pr": 274,
+    "repo": "facelessuser/wcmatch"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "final/rejected/facelessuser_wcmatch_275/source.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 275,
+    "repo": "facelessuser/wcmatch"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 282,
+    "repo": "facelessuser/wcmatch"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 7,
+    "repo": "geographiclib/geographiclib-python"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 21,
+    "repo": "hukkin/tomli"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 22,
+    "repo": "hukkin/tomli"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 24,
+    "repo": "hukkin/tomli"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 25,
+    "repo": "hukkin/tomli"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 27,
+    "repo": "hukkin/tomli"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 35,
+    "repo": "hukkin/tomli"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 67,
+    "repo": "hukkin/tomli"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 232,
+    "repo": "hukkin/tomli"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 315,
+    "repo": "hukkin/tomli"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 17,
+    "repo": "hukkin/tomli-w"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 20,
+    "repo": "hukkin/tomli-w"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 55,
+    "repo": "hukkin/tomli-w"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1904,
+    "repo": "jazzband/pip-tools"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1919,
+    "repo": "jazzband/pip-tools"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2321,
+    "repo": "jazzband/pip-tools"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2325,
+    "repo": "jazzband/pip-tools"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2332,
+    "repo": "jazzband/pip-tools"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2337,
+    "repo": "jazzband/pip-tools"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2364,
+    "repo": "jazzband/pip-tools"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2372,
+    "repo": "jazzband/pip-tools"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2383,
+    "repo": "jazzband/pip-tools"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2396,
+    "repo": "jazzband/pip-tools"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2400,
+    "repo": "jazzband/pip-tools"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2406,
+    "repo": "jazzband/pip-tools"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2419,
+    "repo": "jazzband/pip-tools"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2425,
+    "repo": "jazzband/pip-tools"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2430,
+    "repo": "jazzband/pip-tools"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2444,
+    "repo": "jazzband/pip-tools"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2445,
+    "repo": "jazzband/pip-tools"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2455,
+    "repo": "jazzband/pip-tools"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2473,
+    "repo": "jazzband/pip-tools"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2478,
+    "repo": "jazzband/pip-tools"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2479,
+    "repo": "jazzband/pip-tools"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2512,
+    "repo": "jazzband/pip-tools"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2520,
+    "repo": "jazzband/pip-tools"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 566,
+    "repo": "jazzband/tablib"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 568,
+    "repo": "jazzband/tablib"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 573,
+    "repo": "jazzband/tablib"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 579,
+    "repo": "jazzband/tablib"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 584,
+    "repo": "jazzband/tablib"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 595,
+    "repo": "jazzband/tablib"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json",
+      "final/rejected/jazzband_tablib_613/source.json"
+    ],
+    "pr": 613,
+    "repo": "jazzband/tablib"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 614,
+    "repo": "jazzband/tablib"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json",
+      "final/rejected/jazzband_tablib_651/source.json"
+    ],
+    "pr": 651,
+    "repo": "jazzband/tablib"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json",
+      "final/rejected/jazzband_tablib_656/source.json"
+    ],
+    "pr": 656,
+    "repo": "jazzband/tablib"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 664,
+    "repo": "jazzband/tablib"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 675,
+    "repo": "jazzband/tablib"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 571,
+    "repo": "jd/tenacity"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 576,
+    "repo": "jd/tenacity"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 584,
+    "repo": "jd/tenacity"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 585,
+    "repo": "jd/tenacity"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 586,
+    "repo": "jd/tenacity"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 590,
+    "repo": "jd/tenacity"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 591,
+    "repo": "jd/tenacity"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 601,
+    "repo": "jd/tenacity"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 603,
+    "repo": "jd/tenacity"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 606,
+    "repo": "jd/tenacity"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 614,
+    "repo": "jd/tenacity"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 615,
+    "repo": "jd/tenacity"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 617,
+    "repo": "jd/tenacity"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 622,
+    "repo": "jd/tenacity"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 640,
+    "repo": "jd/tenacity"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 643,
+    "repo": "jd/tenacity"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 653,
+    "repo": "jd/tenacity"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 660,
+    "repo": "jd/tenacity"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 668,
+    "repo": "jd/tenacity"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 677,
+    "repo": "jd/tenacity"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 681,
+    "repo": "jd/tenacity"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 694,
+    "repo": "jd/tenacity"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 696,
+    "repo": "jd/tenacity"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 725,
+    "repo": "jd/tenacity"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 741,
+    "repo": "jd/tenacity"
+  },
+  {
+    "paths": [
+      "final/cohort_exposure_check.json",
+      "final/private/case-008/authority.json",
+      "final/receipts/admission.json",
+      "independent-final-audit.json",
+      "result-data.json"
+    ],
+    "pr": 134,
+    "repo": "jg-rp/python-jsonpath"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 136,
+    "repo": "jg-rp/python-jsonpath"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 139,
+    "repo": "jg-rp/python-jsonpath"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 142,
+    "repo": "jg-rp/python-jsonpath"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 13,
+    "repo": "jmespath/jmespath.py"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 23,
+    "repo": "jmespath/jmespath.py"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 27,
+    "repo": "jmespath/jmespath.py"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 60,
+    "repo": "jmespath/jmespath.py"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 70,
+    "repo": "jmespath/jmespath.py"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 75,
+    "repo": "jmespath/jmespath.py"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 77,
+    "repo": "jmespath/jmespath.py"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 80,
+    "repo": "jmespath/jmespath.py"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 127,
+    "repo": "jmespath/jmespath.py"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 144,
+    "repo": "jmespath/jmespath.py"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 146,
+    "repo": "jmespath/jmespath.py"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 197,
+    "repo": "jmespath/jmespath.py"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 278,
+    "repo": "jmespath/jmespath.py"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 281,
+    "repo": "jmespath/jmespath.py"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 335,
+    "repo": "jmespath/jmespath.py"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2467,
+    "repo": "joke2k/faker"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2468,
+    "repo": "joke2k/faker"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2469,
+    "repo": "joke2k/faker"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2471,
+    "repo": "joke2k/faker"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2482,
+    "repo": "joke2k/faker"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2484,
+    "repo": "joke2k/faker"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2490,
+    "repo": "joke2k/faker"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2494,
+    "repo": "joke2k/faker"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2501,
+    "repo": "joke2k/faker"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 2545,
+    "repo": "joke2k/faker"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 607,
+    "repo": "jsonpickle/jsonpickle"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 612,
+    "repo": "jsonpickle/jsonpickle"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 616,
+    "repo": "jsonpickle/jsonpickle"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 617,
+    "repo": "jsonpickle/jsonpickle"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 630,
+    "repo": "jsonpickle/jsonpickle"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 631,
+    "repo": "jsonpickle/jsonpickle"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 634,
+    "repo": "jsonpickle/jsonpickle"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 636,
+    "repo": "jsonpickle/jsonpickle"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 640,
+    "repo": "jsonpickle/jsonpickle"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 641,
+    "repo": "jsonpickle/jsonpickle"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 642,
+    "repo": "jsonpickle/jsonpickle"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 643,
+    "repo": "jsonpickle/jsonpickle"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 644,
+    "repo": "jsonpickle/jsonpickle"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 645,
+    "repo": "jsonpickle/jsonpickle"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 651,
+    "repo": "jsonpickle/jsonpickle"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 31,
+    "repo": "litl/backoff"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 34,
+    "repo": "litl/backoff"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 73,
+    "repo": "litl/backoff"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 78,
+    "repo": "litl/backoff"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 94,
+    "repo": "litl/backoff"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 111,
+    "repo": "litl/backoff"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 114,
+    "repo": "litl/backoff"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 115,
+    "repo": "litl/backoff"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 117,
+    "repo": "litl/backoff"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 123,
+    "repo": "litl/backoff"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 161,
+    "repo": "litl/backoff"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 173,
+    "repo": "litl/backoff"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 33,
+    "repo": "mahmoud/glom"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 109,
+    "repo": "mahmoud/glom"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 124,
+    "repo": "mahmoud/glom"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 135,
+    "repo": "mahmoud/glom"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 153,
+    "repo": "mahmoud/glom"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 258,
+    "repo": "mahmoud/glom"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 274,
+    "repo": "mahmoud/glom"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 275,
+    "repo": "mahmoud/glom"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json"
+    ],
+    "pr": 2892,
+    "repo": "marshmallow-code/marshmallow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json"
+    ],
+    "pr": 2894,
+    "repo": "marshmallow-code/marshmallow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json"
+    ],
+    "pr": 2901,
+    "repo": "marshmallow-code/marshmallow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json"
+    ],
+    "pr": 2902,
+    "repo": "marshmallow-code/marshmallow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-A/rejected/marshmallow-code_marshmallow_2903/source.json"
+    ],
+    "pr": 2903,
+    "repo": "marshmallow-code/marshmallow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json"
+    ],
+    "pr": 2907,
+    "repo": "marshmallow-code/marshmallow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json"
+    ],
+    "pr": 2909,
+    "repo": "marshmallow-code/marshmallow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json"
+    ],
+    "pr": 2935,
+    "repo": "marshmallow-code/marshmallow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json"
+    ],
+    "pr": 2937,
+    "repo": "marshmallow-code/marshmallow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-A/rejected/marshmallow-code_marshmallow_3016/source.json"
+    ],
+    "pr": 3016,
+    "repo": "marshmallow-code/marshmallow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json"
+    ],
+    "pr": 3034,
+    "repo": "marshmallow-code/marshmallow"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/exposure_audit.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-A/rejected/marshmallow-code_marshmallow_3082/source.json",
+      "pilot-B/exposure_audit.json",
+      "pilot-B/private/case-003/authority.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 3082,
+    "repo": "marshmallow-code/marshmallow"
+  },
+  {
+    "paths": [
+      "final/cohort_exposure_check.json",
+      "final/private/case-007/authority.json",
+      "final/receipts/admission.json",
+      "independent-final-audit.json",
+      "result-data.json"
+    ],
+    "pr": 78,
+    "repo": "mewwts/addict"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 79,
+    "repo": "mewwts/addict"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json",
+      "final/rejected/mewwts_addict_89/source.json"
+    ],
+    "pr": 89,
+    "repo": "mewwts/addict"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 90,
+    "repo": "mewwts/addict"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 113,
+    "repo": "mewwts/addict"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 135,
+    "repo": "mewwts/addict"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 1211,
+    "repo": "more-itertools/more-itertools"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 1235,
+    "repo": "more-itertools/more-itertools"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 1261,
+    "repo": "more-itertools/more-itertools"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 1270,
+    "repo": "more-itertools/more-itertools"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 1279,
+    "repo": "more-itertools/more-itertools"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 1288,
+    "repo": "more-itertools/more-itertools"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-A/rejected/more-itertools_more-itertools_1309/source.json",
+      "pilot-B/receipts/admission.json",
+      "pilot-B/rejected/more-itertools_more-itertools_1309/source.json"
+    ],
+    "pr": 1309,
+    "repo": "more-itertools/more-itertools"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "final/rejected/more-itertools_more-itertools_1311/source.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-A/rejected/more-itertools_more-itertools_1311/source.json",
+      "pilot-B/receipts/admission.json",
+      "pilot-B/rejected/more-itertools_more-itertools_1311/source.json"
+    ],
+    "pr": 1311,
+    "repo": "more-itertools/more-itertools"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "final/rejected/more-itertools_more-itertools_1342/source.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-A/rejected/more-itertools_more-itertools_1342/source.json",
+      "pilot-B/receipts/admission.json",
+      "pilot-B/rejected/more-itertools_more-itertools_1342/source.json"
+    ],
+    "pr": 1342,
+    "repo": "more-itertools/more-itertools"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "final/rejected/more-itertools_more-itertools_1345/source.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 1345,
+    "repo": "more-itertools/more-itertools"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 1346,
+    "repo": "more-itertools/more-itertools"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 1363,
+    "repo": "more-itertools/more-itertools"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 3884,
+    "repo": "pallets/click"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 3912,
+    "repo": "pallets/click"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 4,
+    "repo": "pallets/itsdangerous"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 5,
+    "repo": "pallets/itsdangerous"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 16,
+    "repo": "pallets/itsdangerous"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 18,
+    "repo": "pallets/itsdangerous"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 53,
+    "repo": "pallets/itsdangerous"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 64,
+    "repo": "pallets/itsdangerous"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 65,
+    "repo": "pallets/itsdangerous"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 138,
+    "repo": "pallets/itsdangerous"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 162,
+    "repo": "pallets/itsdangerous"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 282,
+    "repo": "pallets/itsdangerous"
+  },
+  {
+    "paths": [
+      "final/cohort_exposure_check.json",
+      "final/private/case-001/authority.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "independent-final-audit.json",
+      "result-data.json"
+    ],
+    "pr": 1852,
+    "repo": "pallets/jinja"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json"
+    ],
+    "pr": 1858,
+    "repo": "pallets/jinja"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json"
+    ],
+    "pr": 1881,
+    "repo": "pallets/jinja"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json"
+    ],
+    "pr": 1911,
+    "repo": "pallets/jinja"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json"
+    ],
+    "pr": 1960,
+    "repo": "pallets/jinja"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json"
+    ],
+    "pr": 1979,
+    "repo": "pallets/jinja"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/exposure_audit.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/private/case-001/authority.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/exposure_audit.json",
+      "pilot-B/private/case-001/authority.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 1984,
+    "repo": "pallets/jinja"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 2017,
+    "repo": "pallets/jinja"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 2029,
+    "repo": "pallets/jinja"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 2054,
+    "repo": "pallets/jinja"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 2056,
+    "repo": "pallets/jinja"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-A/rejected/pallets_jinja_2061/source.json",
+      "pilot-B/receipts/admission.json",
+      "pilot-B/rejected/pallets_jinja_2061/source.json"
+    ],
+    "pr": 2061,
+    "repo": "pallets/jinja"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json"
+    ],
+    "pr": 2944,
+    "repo": "pallets/werkzeug"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json"
+    ],
+    "pr": 2953,
+    "repo": "pallets/werkzeug"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json"
+    ],
+    "pr": 2986,
+    "repo": "pallets/werkzeug"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json"
+    ],
+    "pr": 3012,
+    "repo": "pallets/werkzeug"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json"
+    ],
+    "pr": 3050,
+    "repo": "pallets/werkzeug"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json"
+    ],
+    "pr": 3058,
+    "repo": "pallets/werkzeug"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json"
+    ],
+    "pr": 3069,
+    "repo": "pallets/werkzeug"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json"
+    ],
+    "pr": 3080,
+    "repo": "pallets/werkzeug"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json"
+    ],
+    "pr": 3089,
+    "repo": "pallets/werkzeug"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-A/rejected/pallets_werkzeug_3129/source.json"
+    ],
+    "pr": 3129,
+    "repo": "pallets/werkzeug"
+  },
+  {
+    "paths": [
+      "final/qualification_history/exposure_audit.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-A/rejected/pallets_werkzeug_3215/source.json",
+      "pilot-B/exposure_audit.json",
+      "pilot-B/private/case-002/authority.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 3215,
+    "repo": "pallets/werkzeug"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 3299,
+    "repo": "pallets/werkzeug"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 172,
+    "repo": "pycontribs/ansi2html"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 173,
+    "repo": "pycontribs/ansi2html"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 178,
+    "repo": "pycontribs/ansi2html"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 192,
+    "repo": "pycontribs/ansi2html"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 221,
+    "repo": "pycontribs/ansi2html"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 228,
+    "repo": "pycontribs/ansi2html"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 229,
+    "repo": "pycontribs/ansi2html"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 232,
+    "repo": "pycontribs/ansi2html"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 236,
+    "repo": "pycontribs/ansi2html"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 251,
+    "repo": "pycontribs/ansi2html"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 260,
+    "repo": "pycontribs/ansi2html"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 261,
+    "repo": "pycontribs/ansi2html"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 365,
+    "repo": "pydot/pydot"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 384,
+    "repo": "pydot/pydot"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 403,
+    "repo": "pydot/pydot"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 411,
+    "repo": "pydot/pydot"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 412,
+    "repo": "pydot/pydot"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 434,
+    "repo": "pydot/pydot"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 439,
+    "repo": "pydot/pydot"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 449,
+    "repo": "pydot/pydot"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 454,
+    "repo": "pydot/pydot"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 467,
+    "repo": "pydot/pydot"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 480,
+    "repo": "pydot/pydot"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 527,
+    "repo": "pydot/pydot"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 554,
+    "repo": "pydot/pydot"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 564,
+    "repo": "pydot/pydot"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 565,
+    "repo": "pydot/pydot"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 585,
+    "repo": "pydot/pydot"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 609,
+    "repo": "pydot/pydot"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1224,
+    "repo": "pypa/build"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1258,
+    "repo": "pypa/build"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1269,
+    "repo": "pypa/build"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1270,
+    "repo": "pypa/build"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1271,
+    "repo": "pypa/build"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1281,
+    "repo": "pypa/build"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1283,
+    "repo": "pypa/build"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1288,
+    "repo": "pypa/build"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1289,
+    "repo": "pypa/build"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1290,
+    "repo": "pypa/build"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1294,
+    "repo": "pypa/build"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1306,
+    "repo": "pypa/build"
+  },
+  {
+    "paths": [
+      "final/cohort_exposure_check.json",
+      "final/private/case-006/authority.json",
+      "final/qualification_history/exposure_audit.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "independent-final-audit.json",
+      "pilot-A/private/case-006/authority.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/exposure_audit.json",
+      "pilot-B/private/case-009/authority.json",
+      "pilot-B/receipts/admission.json",
+      "result-data.json"
+    ],
+    "pr": 281,
+    "repo": "pypa/distlib"
+  },
+  {
+    "paths": [
+      "final/common.json",
+      "final/prior_exposure_refs.json",
+      "pilot-A/common.json",
+      "pilot-B/common.json"
+    ],
+    "pr": 1531,
+    "repo": "pypa/packaging"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 686,
+    "repo": "pypa/wheel"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 696,
+    "repo": "pypa/wheel"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 697,
+    "repo": "pypa/wheel"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 703,
+    "repo": "pypa/wheel"
+  },
+  {
+    "paths": [
+      "final/common.json",
+      "final/prior_exposure_refs.json",
+      "pilot-A/common.json",
+      "pilot-B/common.json"
+    ],
+    "pr": 653,
+    "repo": "pyparsing/pyparsing"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 10,
+    "repo": "pytest-dev/iniconfig"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 15,
+    "repo": "pytest-dev/iniconfig"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 21,
+    "repo": "pytest-dev/iniconfig"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 22,
+    "repo": "pytest-dev/iniconfig"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 52,
+    "repo": "pytest-dev/iniconfig"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 60,
+    "repo": "pytest-dev/iniconfig"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 65,
+    "repo": "pytest-dev/iniconfig"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 66,
+    "repo": "pytest-dev/iniconfig"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 68,
+    "repo": "pytest-dev/iniconfig"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 74,
+    "repo": "pytest-dev/iniconfig"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 87,
+    "repo": "pytest-dev/iniconfig"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 91,
+    "repo": "pytest-dev/iniconfig"
+  },
+  {
+    "paths": [
+      "final/cohort_exposure_check.json",
+      "final/private/case-003/authority.json",
+      "final/qualification_history/exposure_audit.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "independent-final-audit.json",
+      "pilot-A/private/case-003/authority.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/exposure_audit.json",
+      "pilot-B/private/case-005/authority.json",
+      "pilot-B/receipts/admission.json",
+      "result-data.json"
+    ],
+    "pr": 809,
+    "repo": "pytest-dev/pluggy"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 139,
+    "repo": "pytest-dev/py"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json",
+      "final/rejected/pytest-dev_py_141/source.json"
+    ],
+    "pr": 141,
+    "repo": "pytest-dev/py"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 157,
+    "repo": "pytest-dev/py"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 171,
+    "repo": "pytest-dev/py"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 173,
+    "repo": "pytest-dev/py"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 180,
+    "repo": "pytest-dev/py"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 191,
+    "repo": "pytest-dev/py"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 217,
+    "repo": "pytest-dev/py"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json",
+      "final/rejected/pytest-dev_py_229/source.json"
+    ],
+    "pr": 229,
+    "repo": "pytest-dev/py"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json",
+      "final/rejected/pytest-dev_py_243/source.json"
+    ],
+    "pr": 243,
+    "repo": "pytest-dev/py"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 255,
+    "repo": "pytest-dev/py"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 264,
+    "repo": "pytest-dev/py"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 1180,
+    "repo": "pytest-dev/pytest-asyncio"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 1189,
+    "repo": "pytest-dev/pytest-asyncio"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 1198,
+    "repo": "pytest-dev/pytest-asyncio"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 1275,
+    "repo": "pytest-dev/pytest-asyncio"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 1296,
+    "repo": "pytest-dev/pytest-asyncio"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 1387,
+    "repo": "pytest-dev/pytest-asyncio"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 1416,
+    "repo": "pytest-dev/pytest-asyncio"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 1430,
+    "repo": "pytest-dev/pytest-asyncio"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 1474,
+    "repo": "pytest-dev/pytest-asyncio"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 1483,
+    "repo": "pytest-dev/pytest-asyncio"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 1529,
+    "repo": "pytest-dev/pytest-asyncio"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 1623,
+    "repo": "pytest-dev/pytest-asyncio"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 531,
+    "repo": "pytest-dev/pytest-mock"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 535,
+    "repo": "pytest-dev/pytest-mock"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 604,
+    "repo": "pytest-dev/pytest-mock"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 611,
+    "repo": "pytest-dev/pytest-mock"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 617,
+    "repo": "pytest-dev/pytest-mock"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 621,
+    "repo": "pytest-dev/pytest-mock"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 623,
+    "repo": "pytest-dev/pytest-mock"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 629,
+    "repo": "pytest-dev/pytest-mock"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 641,
+    "repo": "pytest-dev/pytest-mock"
+  },
+  {
+    "paths": [
+      "final/cohort_exposure_check.json",
+      "final/private/case-002/authority.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "independent-final-audit.json",
+      "result-data.json"
+    ],
+    "pr": 1513,
+    "repo": "python-attrs/attrs"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json"
+    ],
+    "pr": 1527,
+    "repo": "python-attrs/attrs"
+  },
+  {
+    "paths": [
+      "final/qualification_history/exposure_audit.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/private/case-002/authority.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/exposure_audit.json",
+      "pilot-B/private/case-004/authority.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 1593,
+    "repo": "python-attrs/attrs"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 1615,
+    "repo": "python-attrs/attrs"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 1625,
+    "repo": "python-attrs/attrs"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 1669,
+    "repo": "python-attrs/attrs"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 262,
+    "repo": "python-excel/xlrd"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 264,
+    "repo": "python-excel/xlrd"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 265,
+    "repo": "python-excel/xlrd"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 268,
+    "repo": "python-excel/xlrd"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 270,
+    "repo": "python-excel/xlrd"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 271,
+    "repo": "python-excel/xlrd"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 326,
+    "repo": "python-excel/xlrd"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 349,
+    "repo": "python-excel/xlrd"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 357,
+    "repo": "python-excel/xlrd"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 366,
+    "repo": "python-excel/xlrd"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 380,
+    "repo": "python-excel/xlrd"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 381,
+    "repo": "python-excel/xlrd"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 329,
+    "repo": "python-humanize/humanize"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 346,
+    "repo": "python-humanize/humanize"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 354,
+    "repo": "python-humanize/humanize"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json",
+      "final/rejected/python-humanize_humanize_359/source.json"
+    ],
+    "pr": 359,
+    "repo": "python-humanize/humanize"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 391,
+    "repo": "python-humanize/humanize"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json",
+      "final/rejected/python-humanize_humanize_392/source.json"
+    ],
+    "pr": 392,
+    "repo": "python-humanize/humanize"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 402,
+    "repo": "python-humanize/humanize"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 445,
+    "repo": "python-humanize/humanize"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 461,
+    "repo": "python-humanize/humanize"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 471,
+    "repo": "python-humanize/humanize"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json",
+      "final/rejected/python-humanize_humanize_479/source.json"
+    ],
+    "pr": 479,
+    "repo": "python-humanize/humanize"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 514,
+    "repo": "python-humanize/humanize"
+  },
+  {
+    "paths": [
+      "final/cohort_exposure_check.json",
+      "final/private/case-009/authority.json",
+      "final/receipts/admission.json",
+      "independent-final-audit.json",
+      "result-data.json"
+    ],
+    "pr": 68,
+    "repo": "python-hyper/rfc3986"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 69,
+    "repo": "python-hyper/rfc3986"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 75,
+    "repo": "python-hyper/rfc3986"
+  },
+  {
+    "paths": [
+      "final/receipts/admission.json"
+    ],
+    "pr": 82,
+    "repo": "python-hyper/rfc3986"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1669,
+    "repo": "python-markdown/markdown"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1671,
+    "repo": "python-markdown/markdown"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1672,
+    "repo": "python-markdown/markdown"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1673,
+    "repo": "python-markdown/markdown"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1678,
+    "repo": "python-markdown/markdown"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1696,
+    "repo": "python-markdown/markdown"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1704,
+    "repo": "python-markdown/markdown"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1706,
+    "repo": "python-markdown/markdown"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1709,
+    "repo": "python-markdown/markdown"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1714,
+    "repo": "python-markdown/markdown"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1717,
+    "repo": "python-markdown/markdown"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1722,
+    "repo": "python-markdown/markdown"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 1724,
+    "repo": "python-markdown/markdown"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 943,
+    "repo": "python-poetry/poetry-core"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 949,
+    "repo": "python-poetry/poetry-core"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 950,
+    "repo": "python-poetry/poetry-core"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 953,
+    "repo": "python-poetry/poetry-core"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 954,
+    "repo": "python-poetry/poetry-core"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 955,
+    "repo": "python-poetry/poetry-core"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 959,
+    "repo": "python-poetry/poetry-core"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 964,
+    "repo": "python-poetry/poetry-core"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 966,
+    "repo": "python-poetry/poetry-core"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 971,
+    "repo": "python-poetry/poetry-core"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 972,
+    "repo": "python-poetry/poetry-core"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 973,
+    "repo": "python-poetry/poetry-core"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 974,
+    "repo": "python-poetry/poetry-core"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 978,
+    "repo": "python-poetry/poetry-core"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 986,
+    "repo": "python-poetry/poetry-core"
+  },
+  {
+    "paths": [
+      "final/cohort_exposure_check.json",
+      "final/private/case-010/authority.json",
+      "final/receipts/admission.json",
+      "independent-final-audit.json",
+      "result-data.json"
+    ],
+    "pr": 717,
+    "repo": "python-poetry/tomlkit"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 382,
+    "repo": "python-semver/python-semver"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 383,
+    "repo": "python-semver/python-semver"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 392,
+    "repo": "python-semver/python-semver"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 393,
+    "repo": "python-semver/python-semver"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 396,
+    "repo": "python-semver/python-semver"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 398,
+    "repo": "python-semver/python-semver"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 402,
+    "repo": "python-semver/python-semver"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 405,
+    "repo": "python-semver/python-semver"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 411,
+    "repo": "python-semver/python-semver"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 423,
+    "repo": "python-semver/python-semver"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 427,
+    "repo": "python-semver/python-semver"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 430,
+    "repo": "python-semver/python-semver"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 439,
+    "repo": "python-semver/python-semver"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 453,
+    "repo": "python-semver/python-semver"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 459,
+    "repo": "python-semver/python-semver"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 462,
+    "repo": "python-semver/python-semver"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 464,
+    "repo": "python-semver/python-semver"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 469,
+    "repo": "python-semver/python-semver"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 470,
+    "repo": "python-semver/python-semver"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 471,
+    "repo": "python-semver/python-semver"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 480,
+    "repo": "python-semver/python-semver"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 485,
+    "repo": "python-semver/python-semver"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 490,
+    "repo": "python-semver/python-semver"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 514,
+    "repo": "python-semver/python-semver"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 516,
+    "repo": "python-semver/python-semver"
+  },
+  {
+    "paths": [
+      "final/cohort_exposure_check.json",
+      "final/private/case-005/authority.json",
+      "final/qualification_history/exposure_audit.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "independent-final-audit.json",
+      "pilot-A/private/case-004/authority.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/exposure_audit.json",
+      "pilot-B/private/case-007/authority.json",
+      "pilot-B/receipts/admission.json",
+      "result-data.json"
+    ],
+    "pr": 492,
+    "repo": "python-validators/validators"
+  },
+  {
+    "paths": [
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 499,
+    "repo": "python-validators/validators"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 252,
+    "repo": "python/importlib_metadata"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 253,
+    "repo": "python/importlib_metadata"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 307,
+    "repo": "python/importlib_metadata"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 335,
+    "repo": "python/importlib_metadata"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 358,
+    "repo": "python/importlib_metadata"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 379,
+    "repo": "python/importlib_metadata"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 381,
+    "repo": "python/importlib_metadata"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 433,
+    "repo": "python/importlib_metadata"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 437,
+    "repo": "python/importlib_metadata"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 454,
+    "repo": "python/importlib_metadata"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 472,
+    "repo": "python/importlib_metadata"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 521,
+    "repo": "python/importlib_metadata"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 546,
+    "repo": "python/importlib_metadata"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 199,
+    "repo": "python/importlib_resources"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 200,
+    "repo": "python/importlib_resources"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 225,
+    "repo": "python/importlib_resources"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 242,
+    "repo": "python/importlib_resources"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 244,
+    "repo": "python/importlib_resources"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 274,
+    "repo": "python/importlib_resources"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 290,
+    "repo": "python/importlib_resources"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 293,
+    "repo": "python/importlib_resources"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 301,
+    "repo": "python/importlib_resources"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 314,
+    "repo": "python/importlib_resources"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 331,
+    "repo": "python/importlib_resources"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 26,
+    "repo": "rbarrois/python-semanticversion"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 34,
+    "repo": "rbarrois/python-semanticversion"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 130,
+    "repo": "rbarrois/python-semanticversion"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 145,
+    "repo": "scrapy/parsel"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 149,
+    "repo": "scrapy/parsel"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 156,
+    "repo": "scrapy/parsel"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 177,
+    "repo": "scrapy/parsel"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 186,
+    "repo": "scrapy/parsel"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 189,
+    "repo": "scrapy/parsel"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 202,
+    "repo": "scrapy/parsel"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 223,
+    "repo": "scrapy/parsel"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 232,
+    "repo": "scrapy/parsel"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 233,
+    "repo": "scrapy/parsel"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 240,
+    "repo": "scrapy/parsel"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 258,
+    "repo": "scrapy/parsel"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 259,
+    "repo": "scrapy/parsel"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 261,
+    "repo": "scrapy/parsel"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 273,
+    "repo": "scrapy/parsel"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 277,
+    "repo": "scrapy/parsel"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 278,
+    "repo": "scrapy/parsel"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 290,
+    "repo": "scrapy/parsel"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 318,
+    "repo": "scrapy/parsel"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 342,
+    "repo": "scrapy/parsel"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 356,
+    "repo": "scrapy/parsel"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 360,
+    "repo": "scrapy/parsel"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 370,
+    "repo": "scrapy/parsel"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 379,
+    "repo": "scrapy/parsel"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json",
+      "final/qualification_history/first_unexposed_pool/admission.json",
+      "final/receipts/admission.json",
+      "pilot-A/receipts/admission.json",
+      "pilot-B/receipts/admission.json"
+    ],
+    "pr": 384,
+    "repo": "scrapy/parsel"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 716,
+    "repo": "tox-dev/platformdirs"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 721,
+    "repo": "tox-dev/platformdirs"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 724,
+    "repo": "tox-dev/platformdirs"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 729,
+    "repo": "tox-dev/platformdirs"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 731,
+    "repo": "tox-dev/platformdirs"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 733,
+    "repo": "tox-dev/platformdirs"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 734,
+    "repo": "tox-dev/platformdirs"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 735,
+    "repo": "tox-dev/platformdirs"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 736,
+    "repo": "tox-dev/platformdirs"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 737,
+    "repo": "tox-dev/platformdirs"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 738,
+    "repo": "tox-dev/platformdirs"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 739,
+    "repo": "tox-dev/platformdirs"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 740,
+    "repo": "tox-dev/platformdirs"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 741,
+    "repo": "tox-dev/platformdirs"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 742,
+    "repo": "tox-dev/platformdirs"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 744,
+    "repo": "tox-dev/platformdirs"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 745,
+    "repo": "tox-dev/platformdirs"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 749,
+    "repo": "tox-dev/platformdirs"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 325,
+    "repo": "tox-dev/pyproject-api"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 329,
+    "repo": "tox-dev/pyproject-api"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 330,
+    "repo": "tox-dev/pyproject-api"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 331,
+    "repo": "tox-dev/pyproject-api"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 332,
+    "repo": "tox-dev/pyproject-api"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 337,
+    "repo": "tox-dev/pyproject-api"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 345,
+    "repo": "tox-dev/pyproject-api"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 354,
+    "repo": "tox-dev/pyproject-api"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 357,
+    "repo": "tox-dev/pyproject-api"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 365,
+    "repo": "tox-dev/pyproject-api"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 367,
+    "repo": "tox-dev/pyproject-api"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 369,
+    "repo": "tox-dev/pyproject-api"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 375,
+    "repo": "tox-dev/pyproject-api"
+  },
+  {
+    "paths": [
+      "final/prior_exposure_refs.json"
+    ],
+    "pr": 381,
+    "repo": "tox-dev/pyproject-api"
+  }
+]
