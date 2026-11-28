@@ -15,7 +15,7 @@ def dump(p,x,exclusive=False):
 def load(p):return json.loads(p.read_text())
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def stable(x):return hashlib.sha256(json.dumps(x,sort_keys=True,ensure_ascii=False,separators=(',',':')).encode()).hexdigest()
-def binding():return {str(p.relative_to(ROOT)):sha(p) for p in ROOT.rglob('*') if p.is_file() and p.parts[len(ROOT.parts)] not in ('data','work','public','private','rejected','sources','__pycache__') and '__pycache__' not in p.parts and (p.suffix in ('.py','.json','.md','.txt','.b64') or p.name=='Dockerfile') and p.name not in ('calibration.json','MANIFEST.json')}
+def binding():return {str(p.relative_to(ROOT)):sha(p) for p in ROOT.rglob('*') if p.is_file() and p.parts[len(ROOT.parts)] not in ('data','work','public','private','rejected','sources','prior-download','prior-A','__pycache__') and '__pycache__' not in p.parts and (p.suffix in ('.py','.json','.md','.txt','.b64') or p.name=='Dockerfile') and p.name not in ('calibration.json','MANIFEST.json')}
 def origin_guard():
  origin=load(ROOT/'origin.json')
  assert sha(ROOT/'retained-policy.json')==origin['policy_sha256']=='6eb40e9c1cf1a42cff405ab598807c37ee85470c4056f1874c89ab5441d4d0ae'
@@ -55,6 +55,52 @@ def metadata(repo):
  dump(DATA/'metadata'/(repo.replace('/','_')+'.json'),{'canonical':canonical,'search':result},True)
  return {'canonical':canonical,'status':'METADATA','candidates':result.get('items',[])[:12]}
 
+def first_per_repository(rows):
+ seen=set();out=[]
+ for row in rows:
+  key=row['repo'].lower()
+  if key not in seen:seen.add(key);out.append(row)
+ return out
+
+def assert_cohort_unique(rows):
+ if len(rows)!=len({r['repo'].lower() for r in rows}):raise ValueError('duplicate repository in cohort')
+ if len(rows)!=len({r['id'] for r in rows}):raise ValueError('duplicate case identity')
+
+def preload_A(environment):
+ archive=ROOT/'prior-download/evidence.zip'
+ assert sha(archive)==load(ROOT/'selection.json')['A_inner_sha256']
+ out=ROOT/'prior-A';out.mkdir()
+ with zipfile.ZipFile(archive) as z:
+  assert z.testzip() is None
+  for n in z.namelist():assert (out/n).resolve().is_relative_to(out.resolve())
+  z.extractall(out)
+ manifest=load(out/'MANIFEST.json')
+ for n,h in manifest.items():assert sha(out/n)==h
+ assert not (out/'work/raw/initial').exists(),'A had solver outcomes'
+ previous=load(out/'data/admission.json');selected=first_per_repository(previous['selected']);replays=[];new=[]
+ assert len(selected)==5 and len(previous['selected'])==7
+ for row in selected:
+  ident=row['id'];old=out/'private'/ident;a=load(old/'authority.json')
+  with tempfile.TemporaryDirectory(prefix='requalify-A-') as d:
+   with tarfile.open(old/'base.tar.gz') as tar:tar.extractall(d,filter='data')
+   tree=pathlib.Path(d)/'base';assert sha(tree/a['source_path'])==a['source_sha256'] and sha(tree/a['test_path'])==a['test_sha256']
+   red=runtime.native_test(tree,a['test_path'],a['source_path'])
+   (tree/a['source_path']).write_bytes((old/'author_source.py').read_bytes())
+   green=runtime.native_test(tree,a['test_path'],a['source_path'])
+   assert red['tests']==a['native']['base']['tests'] and green['tests']==a['native']['author']['tests']
+   assert native.admit_red_green(red,green),'retained source authority changed'
+  shutil.copytree(old,ROOT/'private'/ident)
+  case=load(out/'public'/(ident+'.json'));case.update(diagnostic=red['diagnostic'],trace=red['trace'],tests=red['tests'])
+  dump(ROOT/'public'/(ident+'.json'),case)
+  a.update(environment=environment,native={'base':red,'author':green});dump(ROOT/'private'/ident/'authority.json',a)
+  new.append({**row,'authority_sha256':sha(ROOT/'private'/ident/'authority.json'),'public_sha256':sha(ROOT/'public'/(ident+'.json')),'role':'retained-first-A-source-only-qualified'})
+  replays.append({'id':ident,'original':red,'author':green})
+ assert_cohort_unique(new)
+ dump(DATA/'retained-A.json',{'run':46200387882,'archive_sha256':sha(archive),'raw_A_admissions':previous['selected'],'retained':new,'replays':replays,'prior_attempts':len(previous['attempts'])},True)
+ print('RETAINED_A_REQUALIFIED',len(new),'discarded_as_independent',2,'not rescored model outcomes',flush=True)
+ ordinal=max(int(r['id'].split('-')[-1]) for r in previous['attempts'] if r.get('id'))
+ return new,ordinal
+
 def admit():
  if (DATA/'admission.json').exists():raise RuntimeError('ADMISSION_ALREADY_STARTED')
  DATA.mkdir(exist_ok=True);WORK.mkdir(exist_ok=True)
@@ -62,8 +108,7 @@ def admit():
  calibrate();env=runtime.environment();sel=load(ROOT/'selection.json')
  assert len(load(ROOT/'exposure-refs.json'))==563
  prior={(r['repo'].lower(),r['pr']) for r in load(ROOT/'exposure-refs.json')}
- attempts=[];chosen=[];dump(DATA/'admission.json',{'status':'IN_PROGRESS','attempts':attempts,'selected':chosen},True)
- count=0
+ attempts=[];chosen,count=preload_A(env);dump(DATA/'admission.json',{'status':'IN_PROGRESS','prior_A_attempts':322,'attempts':attempts,'selected':chosen},True)
  for repo in sel['candidate_pool']:
   if len(chosen)>=12:break
   started=0
@@ -71,7 +116,7 @@ def admit():
   except Exception as e:
    attempts.append({'repo':repo,'status':'UNKNOWN_REPOSITORY_METADATA','error':type(e).__name__});dump(DATA/'admission.json',{'status':'IN_PROGRESS','attempts':attempts,'selected':chosen});continue
   for item in m['candidates']:
-   if len(chosen)>=12:break
+   if len(chosen)>=12 or any(x['repo'].lower()==m['canonical'].lower() for x in chosen):break
    count+=1;row={'id':f'task-{count:04d}','repo':m['canonical'],'pr':item['number'],'status':'PENDING'};attempts.append(row)
    try:
     if (m['canonical'].lower(),item['number']) in prior:row['status']='EXCLUDED_PRIOR_REFERENCE';continue
@@ -104,6 +149,7 @@ def admit():
    except Exception as e:row.update(status='UNKNOWN_SOURCE_ADMISSION',error=type(e).__name__,detail=str(e)[:180])
    finally:dump(DATA/'admission.json',{'status':'IN_PROGRESS','environment':env,'attempts':attempts,'selected':chosen})
   print('REPOSITORY_COMPLETE',repo,len(chosen),len(attempts),flush=True)
+ assert_cohort_unique(chosen)
  status='ADMITTED' if len(chosen)>=8 else 'UNKNOWN_INSUFFICIENT_COHORT'
  dump(DATA/'admission.json',{'status':status,'environment':env,'attempts':attempts,'selected':chosen})
  files={str(p.relative_to(ROOT)):sha(p) for folder in ('public','private') for p in (ROOT/folder).rglob('*') if p.is_file()}

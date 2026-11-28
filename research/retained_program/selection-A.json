@@ -1,0 +1,173 @@
+{
+  "candidate_pool": [
+    "pallets-eco/blinker",
+    "tqdm/tqdm",
+    "tartley/colorama",
+    "spulec/freezegun",
+    "python-trio/outcome",
+    "grantjenks/python-sortedcontainers",
+    "scrapinghub/w3lib",
+    "python-hyper/hyperframe",
+    "ICRAR/ijson",
+    "prettytable/prettytable",
+    "micheles/decorator",
+    "chardet/chardet",
+    "seatgeek/fuzzywuzzy",
+    "scrapinghub/dateparser",
+    "jaraco/path",
+    "jaraco/text",
+    "jaraco/functools",
+    "alecthomas/voluptuous",
+    "pytoolz/toolz",
+    "davidhalter/parso",
+    "davidhalter/jedi",
+    "agronholm/exceptiongroup",
+    "Infinidat/munch",
+    "drgrib/dotmap",
+    "Kludex/python-multipart",
+    "stchris/untangle",
+    "martinblech/xmltodict",
+    "python-tz/tzlocal",
+    "untitaker/python-atomicwrites",
+    "Pylons/webob",
+    "PyCQA/mccabe",
+    "PyCQA/pycodestyle",
+    "dgilland/pydash",
+    "pallets-eco/cachelib",
+    "ionelmc/python-lazy-object-proxy",
+    "jazzband/configobj",
+    "cjrh/lazy-object-proxy",
+    "python-benedict/python-benedict",
+    "jdunck/python-unicodecsv",
+    "jaraco/more_itertools"
+  ],
+  "exposure_ref_count": 563,
+  "exposure_refs_sha256": "58c88dfb3c07c2f71a05c9538c0f4308a596d85cde080422a641a8bce24e3210",
+  "extra_exclusions": [
+    {
+      "pr": 211,
+      "reason": "completed recipe trial",
+      "repo": "suor/funcy"
+    },
+    {
+      "pr": 319,
+      "reason": "Z metadata known before this trial",
+      "repo": "jquast/wcwidth"
+    }
+  ],
+  "packet_repo_exclusion_evidence": {
+    "mahmoud/boltons": [
+      "final/engine/admit_legacy.py",
+      "pilot-A/engine/admit_legacy.py",
+      "pilot-B/engine/admit_legacy.py"
+    ]
+  },
+  "packet_repo_exclusions": [
+    "mahmoud/boltons"
+  ],
+  "pool": [
+    "pallets-eco/blinker",
+    "tqdm/tqdm",
+    "tartley/colorama",
+    "spulec/freezegun",
+    "python-trio/outcome",
+    "grantjenks/python-sortedcontainers",
+    "scrapinghub/w3lib",
+    "python-hyper/hyperframe",
+    "python-hyper/hpack",
+    "hynek/structlog",
+    "simplejson/simplejson",
+    "ICRAR/ijson",
+    "bottlepy/bottle",
+    "jazzband/inflect",
+    "uiri/toml",
+    "prettytable/prettytable",
+    "micheles/decorator",
+    "chardet/chardet",
+    "seatgeek/fuzzywuzzy",
+    "un33k/python-slugify",
+    "scrapinghub/dateparser",
+    "jaraco/path",
+    "jaraco/text",
+    "jaraco/functools",
+    "alecthomas/voluptuous",
+    "mahmoud/boltons",
+    "pytoolz/toolz",
+    "davidhalter/parso",
+    "davidhalter/jedi",
+    "agronholm/exceptiongroup",
+    "Infinidat/munch",
+    "drgrib/dotmap",
+    "Kludex/python-multipart",
+    "stchris/untangle",
+    "martinblech/xmltodict",
+    "python-tz/tzlocal",
+    "untitaker/python-atomicwrites",
+    "Pylons/webob",
+    "PyCQA/mccabe",
+    "PyCQA/pycodestyle",
+    "lepture/mistune",
+    "dgilland/pydash",
+    "pallets-eco/cachelib",
+    "ionelmc/python-lazy-object-proxy",
+    "jazzband/configobj",
+    "cjrh/lazy-object-proxy",
+    "python-benedict/python-benedict",
+    "jdunck/python-unicodecsv",
+    "tkem/cachetools",
+    "jaraco/more_itertools"
+  ],
+  "prior_packet_sha256": "f20d5dc0e4870a85b2bc21f881ffd1ad1cd769f383a649a88517874c74c14c10",
+  "repo_exclusions": [
+    "bottlepy/bottle",
+    "hynek/structlog",
+    "jazzband/inflect",
+    "jquast/wcwidth",
+    "lepture/mistune",
+    "mahmoud/boltons",
+    "python-hyper/hpack",
+    "simplejson/simplejson",
+    "suor/funcy",
+    "tkem/cachetools",
+    "uiri/toml",
+    "un33k/python-slugify"
+  ],
+  "ros_excluded": [
+    "python-hyper/hpack",
+    "hynek/structlog",
+    "simplejson/simplejson",
+    "bottlepy/bottle",
+    "jazzband/inflect",
+    "uiri/toml",
+    "un33k/python-slugify",
+    "mahmoud/boltons",
+    "lepture/mistune",
+    "tkem/cachetools"
+  ],
+  "scope_documents": [
+    {
+      "id": "3e43e523d7ab81acb430d6d18ad258e9",
+      "last_edited": "2026-11-28T22:31:56.701Z",
+      "length": 3702067,
+      "title": "\ud83e\udde0 Canonical Research State"
+    },
+    {
+      "id": "4103e523d7ab81f0945fdc7d8ff9ae02",
+      "last_edited": "2026-11-28T19:39:44.893Z",
+      "length": 421992,
+      "title": "\ud83c\udfaf 2026-11-07 \u2014 Two-lane value capture and causal reuse execution contract (PRIVATE)"
+    },
+    {
+      "id": "3e43e523d7ab81cc85abdeec64081445",
+      "last_edited": "2026-11-26T19:27:29.645Z",
+      "length": 166181,
+      "title": "\ud83e\udded Metalogic Research OS"
+    },
+    {
+      "id": "3e43e523d7ab81a5bbc9e405e81aba6c",
+      "last_edited": "2026-11-28T19:20:08.798Z",
+      "length": 1907573,
+      "title": "\ud83d\udccd Research Checkpoints"
+    }
+  ]
+}

@@ -1,10 +1,11 @@
-name: Frozen executable program prospective comparison
+name: Frozen executable program prospective comparison B
 on:
   push:
     branches: [research/retained-method-funcy-20261129]
     paths: [.github/workflows/retained-program-prospective.yml]
 permissions:
   contents: read
+  actions: read
 concurrency:
   group: frozen-program-prospective-20261129
   cancel-in-progress: false
@@ -19,6 +20,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12.14'
+      - name: Recover immutable pre-model feasibility lineage A
+        uses: actions/download-artifact@v4
+        with:
+          name: frozen-program-prospective-evidence
+          run-id: 46200387882
+          github-token: ${{ github.token }}
+          path: research/retained_program/prior-download
       - name: Original program, scope, ablation, seal and authority guards
         run: python -m unittest discover -s research/retained_program -p test_program.py -v
       - name: Complete prospective source admission before model proposals

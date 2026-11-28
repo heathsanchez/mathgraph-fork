@@ -51,4 +51,11 @@ class ProgramGuards(unittest.TestCase):
  def test_model_credential_refused_by_native_grader(self):
   with patch.dict(run.os.environ,{'OPENAI_API_KEY':'test-only'}):
    with self.assertRaises(RuntimeError):run.runtime.native_test('/nonexistent','t.py','s.py')
+ def test_first_per_repository_is_not_raw_admission_count(self):
+  rows=[{'repo':'one/repo','id':'a'},{'repo':'ONE/repo','id':'b'},{'repo':'two/repo','id':'c'}]
+  self.assertEqual([r['id'] for r in run.first_per_repository(rows)],['a','c'])
+  with self.assertRaises(ValueError):run.assert_cohort_unique(rows)
+  run.assert_cohort_unique(run.first_per_repository(rows))
+ def test_duplicate_case_identity_is_rejected(self):
+  with self.assertRaises(ValueError):run.assert_cohort_unique([{'repo':'one/repo','id':'a'},{'repo':'two/repo','id':'a'}])
 if __name__=='__main__':unittest.main()

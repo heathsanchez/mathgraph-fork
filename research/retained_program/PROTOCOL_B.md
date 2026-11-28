@@ -1,0 +1,9 @@
+# Pre-model feasibility correction B
+
+29 November 2026. A (46200387882 /9cb3445a) stopped below minimum before any model call. It retained seven records but only five distinct repositories because the first-per-repository break was omitted. The exact A artifact and its unsupported admissions remain immutable lineage. Its infrastructure success is not a completed repair experiment.
+
+B mechanically retains only the first original admission from each A repository, five exact tasks, without selecting on any repair-model outcome. It replays every retained original and isolated author control in the same fixed 60-pin environment. A changed authority stops B; it does not silently replace a task. Raw A records, including the extra two XMLtodict admissions, remain in the packet. Fourteen guards now include case and repository uniqueness plus the first-per-repository operation.
+
+The exact 40-entry extension-seed.json is fixed before its metadata. It is conservatively filtered against the complete old P7 packet, all A metadata and the four recovered research-state sources. 38 new names survive. Duplicate canonical aliases, exact original trees, and original-source/author-test pairs are not independent new tasks. The extension is one distinct source-feasibility phase with no A solver outcome; all earlier records and costs retained. Retained A tasks are verifier-exposed during prequalification and explicitly not globally unopened.
+
+Target12/minimum8, original executable policy and interpreter, body and native-authority constraints, five comparison arms, model and repair ceilings, frozen case denominator, two draws/first-draw primary, exact statistical threshold, no model retries or resampling, and source/candidate replay remain unchanged. No dependencies or oracle are loosened. No further extension is permitted after any model proposal. B stops without models if source authority, uniqueness or minimum fails.
